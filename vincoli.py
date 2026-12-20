@@ -36,7 +36,7 @@ WFS = [
     "https://sitap.cultura.gov.it/geoserver/sitap_ws_clone/wfs",
     "https://sitap.cultura.gov.it/geoserver/sitap_wms_bounce/wfs",
 ]
-CONFINI = "https://raw.githubusercontent.com/addisfederico-web/istat-portale/main/dati/confini/comuni.geojson"
+CONFINI = "https://raw.githubusercontent.com/freidrichs-web/istat-portale/main/dati/confini/comuni.geojson"
 CARTELLA = os.path.join("dati", "vincoli")
 STRATI = os.path.join(CARTELLA, "strati")
 PAGINA = 10000
